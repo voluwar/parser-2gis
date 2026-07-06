@@ -23,7 +23,7 @@ jobs:
             dist: macos-arm
             ext:
 
-          - os: windows-2019
+          - os: windows-2022
             dist: windows
 
     runs-on: ${{ matrix.os }}
