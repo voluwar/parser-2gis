@@ -19,11 +19,13 @@ class ParserOptions(BaseModel):
         skip_404_response: Whether to skip 404 document response or not.
         delay_between_clicks: Delay between each item's click in milliseconds.
         max_records: Max number of records to parse from one URL.
+        max_pages: Max number of pages to parse (0 = unlimited).
         use_gc: Use Garbage Collector.
         gc_pages_interval: Run Garbage Collector every N pages (if `use_gc` enabled).
     """
     skip_404_response: bool = True
     delay_between_clicks: NonNegativeInt = 0
     max_records: PositiveInt = default_max_records()
+    max_pages: NonNegativeInt = 0
     use_gc: bool = False
     gc_pages_interval: PositiveInt = 10

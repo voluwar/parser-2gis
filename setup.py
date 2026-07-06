@@ -107,6 +107,10 @@ if __name__ == '__main__':
             'gui': [
                 'PySimpleGUI==4.59.0',
             ],
+            'gsheets': [
+                'gspread>=6.0.0',
+                'google-auth>=2.0.0',
+            ],
             'dev': (
                 (
                     ["pyinstaller>=5.0,<5.7.0"]

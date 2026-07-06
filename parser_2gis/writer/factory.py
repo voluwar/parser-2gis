@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from typing import TYPE_CHECKING
 
-from .writers import CSVWriter, XLSXWriter, FileWriter, JSONWriter
+from .writers import CSVWriter, XLSXWriter, FileWriter, JSONWriter, GoogleSheetsWriter
 
 from .exceptions import WriterUnknownFileFormat
 

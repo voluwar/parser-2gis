@@ -122,10 +122,15 @@ def parse_arguments() -> tuple[argparse.Namespace, Configuration]:
     p_parser.add_argument('--parser.max-records', metavar='{1000,2000,...}', help='Максимальное количество спарсенных записей с одного URL')
     p_parser.add_argument('--parser.skip-404-response', metavar='{yes,no}', help='Пропускать ссылки вернувшие сообщение "Точных совпадений нет / Не найдено"')
     p_parser.add_argument('--parser.delay_between_clicks', metavar='{0,100,...}', help='Задержка между кликами по записям (миллисекунд)')
+    p_parser.add_argument('--parser.max-pages', metavar='{0,10,20,...}', help='Максимальное количество страниц с одного URL (0 = без лимита)')
 
     other_parser = arg_parser.add_argument_group('Прочие аргументы')
     other_parser.add_argument('--writer.verbose', metavar='{yes,no}', help='Отображать наименования позиций во время парсинга')
     other_parser.add_argument('--writer.encoding', metavar='{utf8,1251,...}', help='Кодировка результирующего файла')
+
+    gsheets_parser = arg_parser.add_argument_group('Google Sheets')
+    gsheets_parser.add_argument('--gsheets-id', metavar='KEY', help='ID Google Sheets таблицы для параллельной записи')
+    gsheets_parser.add_argument('--gsheets-credentials', metavar='PATH', help='Путь к service account JSON файлу (по умолчанию: переменная PARSER_2GIS_GOOGLE_CREDENTIALS)')
 
     rest_parser = arg_parser.add_argument_group('Служебные аргументы')
     rest_parser.add_argument('-v', '--version', action='version', version=f'%(prog)s {version}', help='Показать версию программы и выйти')

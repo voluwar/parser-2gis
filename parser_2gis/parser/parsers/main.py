@@ -269,6 +269,11 @@ class MainParser:
             if walk_page_number and walk_page_number <= current_page_number:
                 walk_page_number = None
 
+            # Limit pages if max_pages is set
+            if self._options.max_pages and current_page_number >= self._options.max_pages:
+                logger.info('Достигнут лимит страниц (%d).', self._options.max_pages)
+                return
+
     def close(self) -> None:
         self._chrome_remote.stop()
 

@@ -2,6 +2,11 @@
 
 ## [Невошедшее]
 
+## [1.3.0] - 06-07-2026
+### Добавлено
+- Добавлен параметр `--parser.max-pages` — ограничение количества страниц с одного URL (по умолчанию: 0 = без лимита). Можно указать, например, `--parser.max-pages 60`.
+- Добавлена запись спарсенных данных напрямую в Google Sheets через `--gsheets-id KEY`. Данные записываются батчами по 50 записей, что предотвращает потерю данных при сбое. Требуется service account JSON файл (указывается через `--gsheets-credentials PATH` или переменную `PARSER_2GIS_GOOGLE_CREDENTIALS`).
+
 ## [1.2.1] - 14-03-2024
 ### Добавлено
 - Добавлена поддержка парсинга остановок. Fix [issue](https://github.com/interlark/parser-2gis/issues/52).
@@ -95,6 +100,7 @@
 
 
 [Невошедшее]: https://github.com/interlark/parser-2gis/compare/v1.2.1...HEAD
+[1.3.0]: https://github.com/interlark/parser-2gis/compare/v1.2.1...v1.3.0
 [1.2.1]: https://github.com/interlark/parser-2gis/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/interlark/parser-2gis/compare/v1.1.2...v1.2.0
 [1.1.2]: https://github.com/interlark/parser-2gis/compare/v1.1.1...v1.1.2

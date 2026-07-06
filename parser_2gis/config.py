@@ -21,6 +21,8 @@ class Configuration(BaseModel):
     writer: WriterOptions = WriterOptions()
     chrome: ChromeOptions = ChromeOptions()
     parser: ParserOptions = ParserOptions()
+    gsheets_id: Optional[str] = None
+    gsheets_credentials: Optional[str] = None
     path: Optional[pathlib.Path] = None
     version: str = config_version
 

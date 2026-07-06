@@ -1,5 +1,5 @@
 from .options import WriterOptions, CSVOptions
-from .writers import CSVWriter, JSONWriter, FileWriter, XLSXWriter
+from .writers import CSVWriter, JSONWriter, FileWriter, XLSXWriter, GoogleSheetsWriter
 from .factory import get_writer
 
 __all__ = [
@@ -9,5 +9,6 @@ __all__ = [
     'XLSXWriter',
     'JSONWriter',
     'FileWriter',
+    'GoogleSheetsWriter',
     'get_writer',
 ]
