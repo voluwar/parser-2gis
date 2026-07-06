@@ -105,8 +105,8 @@ if __name__ == '__main__':
         ],
         extras_require={
             'gui': [
-                'PySimpleGUI==4.59.0',
-            ],
+                            'PySimpleGUI>=4.60.5,<5',
+                        ],
             'gsheets': [
                 'gspread>=6.0.0',
                 'google-auth>=2.0.0',
